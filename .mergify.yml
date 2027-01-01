@@ -1,26 +1,13 @@
-shared:
-  anchor:
-    __proto__:
-      i110canary: anchor-val
-scopes:
-  source:
-    files:
-      __proto__:
-        include:
-          - "lib/**"
-      core:
-        include:
-          - "core/**"
-  capacities:
-    __proto__: 3
-    constructor: 2
-    prototype: 4
-pull_request_rules:
-  - name: i110 rule
-    conditions:
+defaults:
+  __proto__:
+    i110polluted: PWN-DEFAULTS
+  queue_rule:
+    batch_size: 1
+queue_rules:
+  - name: default
+    queue_conditions:
       - base=main
-    actions:
-      request_reviews:
-        users:
-          __proto__: 1
-          alice: 1
+merge_queue:
+  __proto__:
+    i110polluted2: PWN-MERGEQUEUE
+  max_parallel_checks: 5
