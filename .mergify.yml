@@ -1,13 +1,8 @@
 defaults:
   __proto__:
-    i110polluted: PWN-DEFAULTS
-  queue_rule:
-    batch_size: 1
-queue_rules:
-  - name: default
-    queue_conditions:
-      - base=main
+    queue_rule:
+      batch_size: 7
+      merge_method: rebase
 merge_queue:
   __proto__:
-    i110polluted2: PWN-MERGEQUEUE
-  max_parallel_checks: 5
+    max_parallel_checks: 9
