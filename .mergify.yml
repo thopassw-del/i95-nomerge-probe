@@ -3,6 +3,17 @@ defaults:
     queue_rule:
       batch_size: 7
       merge_method: rebase
+      max_checks_retries: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
+      batch_max_wait_time: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
+      checks_timeout: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
 merge_queue:
   __proto__:
+    skip_intermediate_results: true
     max_parallel_checks: 9
+    status_comments: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
+    queue_controls_comment: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
+    reset_on_external_merge: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
+    queued_label: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
+    dequeued_label: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
+    mode: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
+    name: "<img src=x onerror="window.__i120&&(window.__i120.xss=(window.__i120.xss||0)+1)">"
